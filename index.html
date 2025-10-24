@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Step 1</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+        <img class="hotspot-logo" src="assets/HotSpot_Logo.png" width="150" alt="HotSpot">
+        <section class="form-section totalWidth column">
+            <h1>Login to your account</h1>
+            <form action="#" method="post">
+                <label  for="email">Email Address</label>
+                <input class="totalWidth" type="text" id="email" name="email" placeholder="Enter email address" required>
+                <label  for="password">Password</label>
+                <div class="password-wrapper row centerItems">
+                    <input id="password" type="password" placeholder="Enter password" required>
+                    <img src="assets/eye-icon.png" width="22" alt="Show Password">
+                </div>
+                <div class="forgot-password centerItems spaceBetween">
+                    <span class="remember-me flexStart"><input type="checkbox">Remember Me</span>
+                    <a href="#">Forgot Password?</a>
+                </div>
+                <button class="login totalWidth" type="submit">Login</button>
+            </form>
+        </section>
+        <div class="divider centerItems">
+            <span class="autoMargin totalWidth"></span>
+            <p class="autoMargin">Or</p>
+            <span class="autoMargin totalWidth"></span>
+        </div>
+        <section class="social-login-container centerItems column">
+            <button class="social-login google centerItems">
+                <img src="assets/google-logo.png" width="14" />Sign in with Google
+            </button>
+            <button class="social-login apple centerItems">
+                <img src="assets/apple-logo.png" width="14"/>Sign in with Apple
+            </button>
+            <button class="social-login microsoft whiteFont centerItems">
+                <img src="assets/microsoft.png" width="14"/>Sign in with Microsoft
+            </button>
+        </section>
+        <section class="extra-info centerItems column">
+            <p>New User?<a href="#">Click Here</a></p>
+            <p>Want to park your customers and employees? <a href="#">Click Here</a></p>
+        </section>
+    </main>
+</body>
+</html>
